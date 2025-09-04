@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopNow - Online Store</title>
+  <meta name="description" content="ShopNow - Best Online Shopping experience. Buy gadgets, clothes, mobiles & more.">
+  <meta name="keywords" content="ecommerce, shopping, online store, mobiles, clothes, electronics">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo">Shop<span>Now</span></div>
+    <input type="text" id="searchBox" placeholder="Search products...">
+    <button id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=1600&q=80" alt="Shopping Banner">
+    <div class="hero-text">
+      <h1>Shop Smarter with ShopNow</h1>
+      <p>Discover amazing deals on top brands!</p>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <nav class="categories">
+    <button onclick="filterCategory('all')">All</button>
+    <button onclick="filterCategory('electronics')">Electronics</button>
+    <button onclick="filterCategory('fashion')">Fashion</button>
+    <button onclick="filterCategory('mobile')">Mobiles</button>
+    <button onclick="filterCategory('home')">Home</button>
+  </nav>
+
+  <!-- Products -->
+  <main>
+    <h2 class="section-title">Featured Products</h2>
+    <div id="products" class="product-grid"></div>
+  </main>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="toggleCart(false)">&times;</span>
+      <h2>Your Cart</h2>
+      <ul id="cartItems"></ul>
+      <input type="text" id="coupon" placeholder="Enter coupon code">
+      <button onclick="applyCoupon()">Apply</button>
+      <h3>Total: $<span id="cartTotal">0</span></h3>
+      <button onclick="checkout()">Checkout</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 ShopNow | All Rights Reserved</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
